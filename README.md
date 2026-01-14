@@ -1,10 +1,13 @@
-#Marketing Sales Analytics
+# Marketing Sales Analytics
+
 Marketing Performance Analysis Dashboard
 
 Project Overview
+
 This project involves a comprehensive analysis of marketing campaign performance across multiple product categories and channels. The goal was to evaluate the efficiency of ad spend, identify high-performing products, and understand the relationship between conversions, revenue, and ROI.
 
 Folder Content
+
 Data/ Folder that contains the data
 
 Dashboard/ Folder for the .pbix file (the report)
@@ -54,3 +57,10 @@ Download the .pbix file from the Dashboard/ folder.
 Open with Power BI Desktop.
 
 Use the Date and Product Name slicers at the top right to filter the data for specific timeframes or items.
+
+Author
+
+Oyinloluwa
+
+Data Analyst
+
